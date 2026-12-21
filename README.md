@@ -8,6 +8,12 @@
 
 ![影梭主图](images/01-main.jpg)
 
+## 演示视频
+
+[完整版演示（3分52秒）：自动剪辑 → TikTok 自动发布 → 右豹 Pine Drama 自动回填](demo/yingsuo-demo.mp4)
+
+> 演示使用测试素材与账号，外部平台为测试响应。
+
 ## 工作流
 
 ```text
